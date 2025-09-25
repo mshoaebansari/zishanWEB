@@ -1,0 +1,35 @@
+p {
+    color: blue;
+    text-align: justify;
+}
+
+
+#Headingmore {
+    color: blueviolet;
+}
+
+#headingmorep {
+    color: black;
+    text-align: justify;
+}
+
+.odd {
+    color: brown;
+}
+
+#div1 {
+    color: chartreuse;
+}
+
+#div3 {
+    color: yellowgreen;
+}
+
+.even {
+    color: cadetblue;
+    font-size: 22px;
+}
+
+body {
+    background-color: lightcoral
+}

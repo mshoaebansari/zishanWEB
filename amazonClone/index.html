@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Grid Clone</title>
+    <style>
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .wrapper {
+            display: grid;
+            width: 100vw;
+            gap: 0px;
+            grid-template-rows: repeat(4,auto);
+            background-color: lightgray;
+        }
+
+        .header, .navbar {
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        .slider {
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+    
+
+        .row1 {
+            display: grid;
+            grid-template-columns: repeat(4,auto);
+            gap: 20px;
+            padding: 20px;          
+        }
+
+        .box {
+            display: grid;
+            grid-template-rows: repeat(4,auto);
+            border: solid1 1px red;
+            gap: 10px;
+            padding: 10px;
+            background-color: white;
+        }
+
+        
+
+        .row2 {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(4,auto);
+            border: solid 1px  black;
+            padding: 10px;
+        }
+
+        .r2, .r3 {
+            grid-template-columns: repeat(2,auto);
+            display: grid;
+            gap: 2px;
+        }
+
+        .innerbox {
+            display: grid;
+            grid-template-rows: repeat(2,auto);
+        }
+
+        .innerbox .pic img {
+            width: 90%;
+        }
+
+        .innerbox .pic img:hover {
+            cursor: pointer;
+            
+        }
+
+        .innerbox p {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        
+       .row3 {
+       
+        display: grid;
+        gap: 20px;
+        grid-template-rows: repeat(2,auto);
+        border: solid 1px  black;
+        padding: 10px;
+        background-color: white;
+       }
+
+
+       .c1 {
+        display: grid;
+        grid-template-columns: repeat(5,auto);
+       }
+
+       .c1 .pic img {
+        width: 90%;
+       }
+
+       .c1 .pic {
+        margin: 10px;
+    }
+
+    .header {
+        background-color: #222;
+        display: grid;
+        grid-template-columns: repeat(7,auto);
+        color: white;
+    }
+
+    #psearch {
+        height: 30px;
+        display: grid;
+        grid-template-columns: repeat(3,auto);
+        margin-right: 10px;
+    }
+
+    
+    #products {
+        background-color: #ccc;
+        border-radius: 8px 0px 0px 8px;
+        border: none;
+        width: 50px;
+        margin-right: -25px;
+    }
+
+    #psearch button {
+        background-color: bisque;
+        border-radius: 0px 8px 8px 0px ;
+        padding: 10px 5px;
+        border: none;
+        margin-left: -12px ;
+    }
+
+    .lang {
+        width: 80px;
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+
+   #sbar {
+        width: 400px;
+        padding: 4px;
+   }
+
+   .navbar {
+    display: grid;
+    grid-template-columns: repeat(13,auto);
+    text-decoration: none;
+    background-color: #232F3E;
+    
+    
+    
+}
+
+.nfont {
+    color: white;
+    text-decoration: none;
+    font-size: 18npx;
+}
+
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <img src="images/amazon1.jpg" alt="" width="100">
+
+            <div> 
+                <span>Delivering to Malegaon 423204</span>
+                <h3>Update location</h3>           
+            </div>
+
+            
+                <div id="psearch">
+                    <select name="" id="products">
+                        <option value="">All</option>
+                        <option value="">Elec</option>
+                        <option value="">Beauty</option>
+                        <option value="">Car</option>
+                        <option value="">Alexa </option>
+                        <option value="">Face</option>
+                        <option value=""> fresh</option>
+                        <option value="">other</option>
+                    </select>
+
+                    <input type="text" placeholder="Search Amazon.in" id="sbar">
+
+                    <button> <img src="images/search.png" alt="" width="18" id="search"></button>
+                </div>
+
+                <div class="lang">
+                    <select name="" id="">
+                        <option value="">Hindi</option>
+                        <option value="">English</option>
+                        <option value="">Marathi</option>
+                        <option value="">tamil</option>
+                        <option value="">Chinese</option>
+                        <option value="">japanese</option>
+                        <option value="">Urdu</option>
+                    </select>
+                </div>
+            
+                <div>
+                    <span>Hello, Sign in</span>
+                    <h3>Account & Lists</h3>
+                </div>
+
+                <div>
+                    <span>Returns</span>
+                    <h3>& Orders </h3>
+                </div>
+
+                <div>
+                    <img src="images/cart.png" alt="" width="20">
+                    Cart
+                </div>
+
+
+        </div>
+        <div class="navbar">
+            <a href="#" class="nfont">All</a>
+            <a href="#" class="nfont">Fresh</a>
+            <a href="#" class="nfont">MX Player</a>
+            <a href="#" class="nfont">Sell</a>
+            <a href="#" class="nfont">BestSellers</a>
+            <a href="#" class="nfont">Mobiles</a>
+            <a href="#" class="nfont">Today's Deals</a>
+            <a href="#" class="nfont">Prime</a>
+            <a href="#" class="nfont">Customer Service</a>
+            <a href="#" class="nfont">Electronics</a>
+            <a href="#" class="nfont">New Releases</a>
+            <a href="#" class="nfont">Fashion</a>
+            <a href="#" class="nfont">Home & Kitchen</a>
+        </div>
+
+        <div class="slider">
+            slider
+        </div>
+
+
+        <div class="row1">
+
+            <!--Box 1 Start here -->
+            <div class="box">
+
+                <div class="r1"><h3>Revamp You Home With In Style</h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/cusion.jpg" alt=""></div>
+                        <p>Cusion Cover, Bedsheet and More...</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/astronots.jpg" alt=""></div>
+                        <p>Figurines vases and More...</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tool - Copy.jpg" alt=""></div>
+                        <p>Starting From 199rs | Lightning Materials</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/wallpaper - Copy.jpg""></div>
+                        <p>Starting Upto 499rs</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+
+            </div>
+
+            <!--Box 2 Start Here-->
+
+            <div class="box">
+                <div class="r1"><h3>Appliances for you home | Upto 55% off </h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/Air Condtioner.jpg" alt=""></div>
+                        <p>Air Condtioner</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/microwaves.jpg""></div>
+                        <p>Figurines vases and More...</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/washingmachine.jpg" alt=""></div>
+                        <p>Home Storage</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/lightning.jpg" alt=""></div>
+                        <p>Lightning Solution</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+
+            <!--Box 3 start here-->
+
+            <div class="box">
+                <div class="r1"><h3>Starting ₹149 | Headphones</h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/boat.jpg" alt=""></div>
+                        <p>Starting 249rs | BoAt</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/boult.jpg" alt=""></div>
+                        <p>Starting 649rs | Boult</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/noise - Copy.jpg" alt=""></div>
+                        <p>Starting from 999rs | Noise</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/zebronics - Copy.jpg" alt=""></div>
+                        <p>Starting Upto 1499rs | Zebronics</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+
+            <!--Box 4 Start here-->
+            <div class="box">
+                <div class="r1"><h3>Under ₹499 | Deals on home improvement</h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/katha - Copy.jpg" alt=""></div>
+                        <p>Starting from 99rs | Cleaning Supplies</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/shower - Copy.jpg" alt=""></div>
+                        <p>Under 399rs | Bathroom Accessories</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/homestorage.jpg" alt=""></div>
+                        <p>Home Storage</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/lightning.jpg" alt=""></div>
+                        <p>Lightning Solution</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+        </div>
+
+        <!--ROW 2 START HERE-->
+
+        <div class="row2">
+
+            
+            <!--Box 1 Start here -->
+            <div class="box">
+
+                <div class="r1"><h3>Up to 50% off | Baby care & toys | Amazon Brands</h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/diapers - Copy - Copy.jpg" alt=""></div>
+                        <p>upto 40% off | Baby Care</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/ghota - Copy - Copy.jpg" alt=""></div>
+                        <p>Toy for kids Under 99rs</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/babay safty.jpg" alt=""></div>
+                        <p>Starting from 199rs | baby Safety </p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/RC CArs.jpg" alt=""></div>
+                        <p>Rc Car</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+
+            </div>
+
+            <!--Box 2 Start Here-->
+
+            <div class="box">
+                <div class="r1"><h3>Automotive essentials | Up to 60% off</h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/cleaning accessroies.jpg" alt=""></div>
+                        <p>Cleaning Accessories</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tyre and fim car - Copy - Copy.jpg" alt=""></div>
+                        <p>Tyre and Rim Care</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/helmets.jpg" alt=""></div>
+                        <p>Helmets</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/vaccum cleaner.jpg" alt=""></div>
+                        <p>vaccum Cleaner</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+
+            <!--Box 3 start here-->
+
+            <div class="box">
+                <div class="r1"><h3>Starting ₹199 | Amazon Brands & more
+                </h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/bedsheet.jpg" alt=""></div>
+                        <p>Starting 199rs | BedhSheet.</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/parde.jpg" alt=""></div>
+                        <p>Starting 199rs | Curtain</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/board.jpg" alt=""></div>
+                        <p>Ironing Bed and More...</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/hiran.jpg" alt=""></div>
+                        <p>Upto 66% off | Home Decor</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+
+            <!--Box 4 Start here-->
+            <div class="box">
+                <div class="r1"><h3>Get your desired TV screen size | Starting ₹6,999
+                </h3></div>
+
+                <div class="r2">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tv1.jpg" alt=""></div>
+                        <p>Budget Tv's | Save Extra's with no Cost EMI</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tv2.jpg" alt=""></div>
+                        <p>4k TV's | Upto 24 months No Cost EMI</p>
+                    </div>
+                </div>
+
+                <div class="r3">
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tv3.jpg" alt=""></div>
+                        <p>Big Screen Free Installation</p>
+                    </div>
+                    <div class="innerbox">
+                        <div class="pic"> <img src="images/tv4.jpg" alt=""></div>
+                        <p>Ultra Premium tV's Upto 22% off</p>
+                    </div>
+                </div>
+
+                <div class="r4">
+                    <a href="#">Explore More...</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row3"> 
+            <div class="c1">
+                <h3>Starting ₹499 | Gear Up For Victory, Next-level Gaming Starts Here</h3>
+            </div>
+            <div class="c1">
+                <div class="c1 pic"> <img src="images/controller1 - Copy.jpg" alt=""></div>
+
+                <div class="c1 pic"> <img src="images/mouse.jpg" alt=""></div>
+                <div class="c1 pic"> <img src="images/keyboards.jpg" alt=""></div>
+                <div class="c1 pic"> <img src="images/controller2.jpg" alt=""></div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>

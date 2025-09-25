@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Properties</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .box
+        {
+            width: 200px;
+            height: 200px;
+            background-color: salmon;
+            padding: 5px;
+            margin: 20px;
+            text-align: justify;
+            border-radius: 10px;
+            animation-name: moveright;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-fill-mode: backwards;
+        
+        }
+
+        .box h3 {
+            text-align: center;            
+        }
+
+        @keyframes moveright {
+            from{margin-left: 0px;}
+            to { margin-left: 1000px;}
+        }
+
+        .box1
+        {
+            width: 200px;
+            height: 200px;
+            background-color: salmon;
+            padding: 5px;
+            margin: 20px;
+            text-align: justify;
+            border-radius: 10px;
+            animation-name: moveright;
+            animation-duration: 1s;
+            animation-timing-function: ease;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-fill-mode: backwards;
+        
+        }
+
+        .box2
+        {
+            width: 200px;
+            height: 200px;
+            background-color: salmon;
+            padding: 5px;
+            margin: 20px;
+            text-align: justify;
+            border-radius: 10px;
+            animation-name: moveright;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-fill-mode: backwards;
+        
+        }
+        
+
+</style>
+</head>
+<body>
+
+    <div class="box">
+        <h3>Heading1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima totam reprehenderit, illo, perferendis nam autem doloribus culpa veritatis saepe dolor voluptatem omnis placeat ea est magni odio deserunt eius amet.</p>
+    </div>
+
+    <div class="box1">
+        <h3>Heading1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima totam reprehenderit, illo, perferendis nam autem doloribus culpa veritatis saepe dolor voluptatem omnis placeat ea est magni odio deserunt eius amet.</p>
+    </div>
+
+
+    <div class="box2">
+        <h3>Heading1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima totam reprehenderit, illo, perferendis nam autem doloribus culpa veritatis saepe dolor voluptatem omnis placeat ea est magni odio deserunt eius amet.</p>
+    </div>
+
+
+
+
+
+</body>
+</html>

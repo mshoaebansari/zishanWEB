@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid </title>
+    <style>
+        * {
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+
+
+        .container {
+            background-color: salmon;
+            padding: 20px;
+            gap: 10px;
+            display: grid; 
+            grid-template-columns: repeat(5,auto);
+            grid-template-rows: repeat(6,auto);
+
+        }
+
+        .items {
+            border: solid 1px black
+        }
+
+        .it1 {
+            
+            grid-column: 1/6;
+            background-color: aqua;
+            display: grid;
+            grid-template-columns: auto auto;
+            justify-content: space-between;
+            
+            
+        }
+
+
+        .it2 {
+            background-color: lightgray;
+            grid-column: 1/4;
+            grid-row: 2/4;
+        }
+
+        .it3 {
+            background-color: lightgreen;
+            grid-row: 2/4;
+            grid-column: 4/6;
+        }
+
+        .it4 {
+            background-color: bisque;
+            grid-row: 4/5;
+            grid-column: 1/6;
+        }
+
+
+        .it5{
+            background-color: lightpink;
+            grid-column: 1/3;
+        }
+
+        .it6{
+            background-color: black;
+        }
+
+        .it7 {
+            background-color: aquamarine;
+            grid-column: 4/6;
+        }
+
+        .it8 {
+            background-color: lightseagreen;
+            grid-column: 1/6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items it1">
+            <h2>This is OUR Fisrt WEBPAGE</h2>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Register</a>
+        </div>
+        <div class="items it2">
+            <h3>Paragraphs</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Velit aliquam quod quis fuga ad distinctio neque nam vel iusto voluptatibus. Ad, animi. Mollitia tempora distinctio vero nam at ab temporibus atque placeat veritatis! Exercitationem, provident aspernatur nesciunt asperiores repellat at tempore cum numquam blanditiis consequuntur beatae culpa iste necessitatibus cumque ipsa in esse natus libero maiores consectetur, voluptate commodi? Rerum tempore consequatur vel eos eligendi adipisci deserunt, maiores incidunt ipsam deleniti, nemo animi minima accusamus ut sunt assumenda sed cumque corrupti at similique voluptatibus unde omnis alias? Numquam sit, dolorum impedit cum sint quos tenetur! Sed eveniet totam neque. Sapiente? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consequatur temporibus quos officiis reiciendis esse pariatur odio, ullam dolorem, fuga amet maxime ratione velit labore. Tempore, architecto alias magni pariatur vero aspernatur in eos quas fuga enim eum! Exercitationem quia nihil delectus eligendi ipsam cumque ducimus fugiat numquam dolores neque nam, laborum, iusto vel distinctio quod praesentium earum harum officiis? Debitis tenetur, quo consectetur officia illo quibusdam harum ea. Dignissimos saepe, est doloribus earum, veniam beatae non dolore ipsa et impedit obcaecati repudiandae! Consequatur eveniet omnis, possimus cupiditate necessitatibus vel vero molestiae error, dolorem, iusto nisi. Quis laborum itaque illo enim?</p>
+        </div>
+        <div class="items it3">
+            <h3>ABOUT NATURE</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut ea possimus asperiores quos accusamus non quas. Quae ab totam ex minima non porro iure, unde in, error voluptas molestiae quod a quidem omnis commodi nam dolorem consequuntur vel fugit tenetur ratione doloribus! Sit rerum non possimus corporis sapiente numquam dolore? Sit voluptate, adipisci, autem dolorum, facere neque optio voluptatum quod at ipsum quas tenetur velit? Et nulla doloribus quia repellendus? Optio veritatis repudiandae tenetur in cupiditate non similique impedit repellat nostrum. Officia ipsa, impedit qui quo nemo fugiat quaerat similique cumque explicabo saepe odit autem ex provident dicta odio nihil eum, atque iure nostrum laudantium officiis ut repellendus? Repellendus debitis temporibus modi molestiae consequatur quidem porro dignissimos nulla ad minima odit accusantium quibusdam, incidunt rerum vero veritatis eum dolore nihil? Quaerat quas et nisi inventore quisquam recusandae eius odit maxime quasi labore doloribus alias adipisci fugiat quam, architecto sed rerum quo nemo ipsum, illum ullam ea dolor? Modi placeat eligendi blanditiis consequatur nulla ea similique, eaque qui amet voluptate saepe earum reiciendis quidem nemo aut illum aliquid officiis asperiores. Modi esse expedita rerum quia cupiditate illo enim quisquam libero nam ad aut nihil tempore nesciunt beatae, odio reiciendis soluta ratione? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure, vero laboriosam atque eos nobis dolores nostrum ab culpa architecto cumque numquam sit dolor nemo blanditiis ipsa eaque? Id accusantium porro maxime voluptatem quos nam temporibus doloremque praesentium repudiandae, eius aliquam atque odio nulla ad. Eaque beatae qui iste saepe sequi ab, aperiam neque dicta animi alias possimus optio magnam sapiente nostrum enim ipsum quas minima quae, sint perspiciatis incidunt. Neque delectus id, temporibus eveniet, dolore quisquam explicabo est modi a eos error hic laborum, cumque harum ducimus tempora illum accusantium amet aspernatur nulla incidunt. Quas ex repellat consequuntur placeat nihil.
+            </p>
+        </div>
+        <div class="items it4">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum, quae consectetur facere velit earum tempore quisquam alias perferendis quod illo accusamus ratione excepturi pariatur, animi soluta nulla dignissimos consequatur maxime? Doloribus aut iste quis sint fugiat aspernatur est ullam sed nisi dicta quia, perferendis reprehenderit nihil fugit, ut animi recusandae maxime? Eaque quaerat omnis at quae officia ducimus accusantium culpa corrupti! Sint possimus aperiam explicabo nihil amet dolorem quisquam voluptatem reiciendis doloremque ullam! Consequatur explicabo ut dolores consectetur porro odio nostrum aut dolore sint. Odit, consequuntur. Eligendi voluptate laudantium deleniti, repudiandae, incidunt ab vel unde esse exercitationem laborum quaerat nam. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit, eos officia quos et officiis quo earum non necessitatibus libero culpa amet molestiae debitis! Corrupti qui aperiam placeat voluptate temporibus nisi asperiores repudiandae sapiente fugit aspernatur numquam laudantium, non quia, tenetur vero dolores, soluta eum. Fugit nam consequatur reiciendis quibusdam temporibus voluptates voluptatibus dolore nulla ab id quia enim ad tempore amet ipsa, delectus ullam sunt quaerat. Quia, hic incidunt. Dolore qui molestias sapiente doloribus ea reprehenderit deserunt beatae veniam? Facilis perferendis molestias possimus libero, similique voluptatum, dolor consequuntur excepturi modi laborum natus temporibus exercitationem dignissimos repellat nam facere vitae distinctio?
+        </div>
+        <div class="items it5">
+            <img src="pexels-markusspiske-364495.jpg" alt="" width="300px">
+        </div>
+
+
+        <div class="items it6">
+            <img src="https://images.pexels.com/photos/7539791/pexels-photo-7539791.jpeg" alt="" width="200px">
+        </div>
+
+
+        <div class="items it7">
+            <img src="user.png" alt="" width="300px">
+        </div>
+        <div class="items it8">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique cum officia quibusdam iure? Alias quae soluta quo laborum saepe impedit, excepturi nulla debitis nisi dicta rem voluptates itaque aliquam. Cum!</p>
+            <p>Emails:Sjhjkdhfjkh@gmail.com</p>
+            <p>Contact:2736729</p>
+            <p>services: lkjfkajsdflkjd</p>
+        </div>
+    </div>
+</body>
+</html>

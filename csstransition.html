@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CSS Transition</title>
+    <style>
+
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .box {
+            background-color: lightcoral;
+            width: 300px;
+            padding: 20px;
+            margin:20px;
+            text-align: center;  
+
+        }
+
+        .box:hover {
+            background-color: aqua;
+            cursor: pointer;
+            border-radius: 40px;
+            font-size: 18px;
+            transition: all 5s  ease-in;
+            transition-duration: 5s ;
+            
+        }
+
+        img {
+            
+            padding: 20px;
+        }
+
+        img:hover {
+            cursor: pointer;
+            box-shadow: 0px 0px 100px;
+            transition: all 2s ease-in;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h3>Heading</h3>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat, id nam temporibus totam velit provident. Molestiae quos deleniti, recusandae similique accusantium quidem vero modi et perferendis qui explicabo nemo laboriosam. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Temporibus, consectetur! Alias laboriosam ullam nobis sequi reprehenderit sapiente asperiores quaerat vero sed a. Labore molestias, officiis cupiditate ducimus, alias odit tempore eos commodi eius iusto doloribus vel saepe optio illum dolores?
+    </div>
+
+    <img src="https://images.pexels.com/photos/5381501/pexels-photo-5381501.jpeg" alt="" width="200px"  id="img">
+</body>
+</html>

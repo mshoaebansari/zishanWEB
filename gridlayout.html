@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <style>
+        * {
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+
+
+        .container {
+            background-color: aqua;
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            grid-template-rows: 100px 50px auto 100px; 
+           
+                       
+        }
+
+        .container .box {
+            border: solid 1px black;
+            padding: 20px;
+        }
+
+        .items {
+            background-color: lightgray;
+            display: grid;
+            grid-template-rows: 50px auto 50px;
+        }
+
+        .inner {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 10px;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" style="background-color: crimson;">1</div>
+        <div class="box" style="background-color: chocolate;">2</div>
+
+
+        <div class="box inner">
+
+            <div class="items">
+                <h3>Heading</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error quidem tenetur eveniet iure sit alias suscipit nulla modi minus eaque possimus perferendis ad, velit dolores.</p>
+                <button>Click HERE!</button>
+            </div>
+
+            <div class="items">
+                <h3>Heading</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea cupiditate quo provident nesciunt, voluptatem cum amet numquam repellat ipsam qui optio autem iure dignissimos vitae!</p>
+                <button>Click HERE!</button>
+
+            </div>
+
+            <div class="items">
+                <h3>Heading</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error magni sint sequi mollitia velit est alias! Illo, suscipit dignissimos cumque atque vitae deserunt id minus.</p>
+                <button>Click HERE!</button>
+
+            </div>
+
+
+            <div class="items">
+                <h3>Heading</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi unde corporis voluptas pariatur culpa repudiandae ducimus perferendis illum, illo beatae et architecto nostrum dignissimos aperiam.</p>
+                <button>Click HERE!</button>
+
+                
+            </div>
+
+        </div>
+        
+        <div class="box" style="background-color: blue;">4</div>
+    </div>
+</body>
+</html>

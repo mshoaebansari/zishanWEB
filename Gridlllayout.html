@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: grid;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: aqua;
+            display: grid;
+            width: 90vw;
+            grid-template-rows: repeat(4, auto);
+            align-items: center;
+        }
+
+        .Header {
+            background-color: lightcoral;
+            display: grid;
+            grid-template-columns: auto auto;
+            justify-content: space-between;
+            
+        }
+
+        .navbar {
+            background-color: aquamarine;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: repeat(4,auto);
+            background-color: bisque;
+            grid-template-columns: auto auto auto auto;
+            gap: 15px;
+            justify-content: space-between;
+        }
+
+        .box
+        {
+            background-color: lightgray;
+            display: grid;
+            grid-template-rows: auto auto auto;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .box h3 {
+            text-align: center;
+
+        }
+
+        .box p {
+            text-align: justify;
+        }
+
+        .box button {
+            border: solid 1px black;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        .box button:hover {
+            background-color: lightblue;
+            font-size: 10px;
+            cursor: pointer;
+        }
+
+        .navbar {
+            padding: 3px;
+            text-align: right;
+            
+        }
+
+        .navbar a{
+            text-decoration: none;
+            color: darkblue;
+            margin: 70px;
+            margin-right: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="Header"><h1>Graphic Designing</h1>
+            <div class="social">
+        <a href="#"> <img src="communication.png" alt="" width="30px"> </a>
+        <a href="#"> <img src="logo.png" alt="" width="30px"> </a>
+        <a href="#"> <img src="instagram (1).png" alt="" width="30px"> </a>
+        </div>
+        </div>
+
+
+        <div class="navbar">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Register</a>
+        </div>
+
+        <div class="content">
+            <div class="box">
+                <h3>Heading3</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat, eius dolorum, minus facere accusantium tenetur ullam velit natus officiis quasi alias optio ea a. Corporis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, culpa natus alias, dolores architecto voluptas sunt mollitia iure ratione, ex sint reprehenderit odit quos modi voluptatibus. Inventore quaerat quod et libero illum error, nam consequuntur excepturi ducimus doloremque iusto ullam quas nemo est distinctio iure recusandae sapiente cum officiis vel doloribus facere aspernatur! Blanditiis similique totam nostrum reiciendis ex vitae! Corrupti eius aperiam iste qui itaque minima, totam magnam? Quidem, voluptatibus similique? Tenetur, libero. Accusamus hic, ducimus illum voluptatibus eaque nemo officiis veritatis ea voluptas iusto id dolorum. Nulla nostrum quod nihil quisquam quas quam iste, ipsa commodi porro itaque?</p>
+                <button>Click HERE!</button>
+            </div>
+
+
+            <div class="box">
+                  <h3>Heading3</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat, eius dolorum, minus facere accusantium tenetur ullam velit natus officiis quasi alias optio ea a. Corporis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, culpa natus alias, dolores architecto voluptas sunt mollitia iure ratione, ex sint reprehenderit odit quos modi voluptatibus. Inventore quaerat quod et libero illum error, nam consequuntur excepturi ducimus doloremque iusto ullam quas nemo est distinctio iure recusandae sapiente cum officiis vel doloribus facere aspernatur! Blanditiis similique totam nostrum reiciendis ex vitae! Corrupti eius aperiam iste qui itaque minima, totam magnam? Quidem, voluptatibus similique? Tenetur, libero. Accusamus hic, ducimus illum voluptatibus eaque nemo officiis veritatis ea voluptas iusto id dolorum. Nulla nostrum quod nihil quisquam quas quam iste, ipsa commodi porro itaque?</p>
+                <button>Click HERE!</button>
+            </div>
+
+
+            <div class="box">
+                <h3>Heading3</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat, eius dolorum, minus facere accusantium tenetur ullam velit natus officiis quasi alias optio ea a. Corporis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, culpa natus alias, dolores architecto voluptas sunt mollitia iure ratione, ex sint reprehenderit odit quos modi voluptatibus. Inventore quaerat quod et libero illum error, nam consequuntur excepturi ducimus doloremque iusto ullam quas nemo est distinctio iure recusandae sapiente cum officiis vel doloribus facere aspernatur! Blanditiis similique totam nostrum reiciendis ex vitae! Corrupti eius aperiam iste qui itaque minima, totam magnam? Quidem, voluptatibus similique? Tenetur, libero. Accusamus hic, ducimus illum voluptatibus eaque nemo officiis veritatis ea voluptas iusto id dolorum. Nulla nostrum quod nihil quisquam quas quam iste, ipsa commodi porro itaque?</p>
+                <button>Click HERE!</button>
+            </div>
+
+            <div class="box">
+                <h3>Heading3</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat, eius dolorum, minus facere accusantium tenetur ullam velit natus officiis quasi alias optio ea a. Corporis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, culpa natus alias, dolores architecto voluptas sunt mollitia iure ratione, ex sint reprehenderit odit quos modi voluptatibus. Inventore quaerat quod et libero illum error, nam consequuntur excepturi ducimus doloremque iusto ullam quas nemo est distinctio iure recusandae sapiente cum officiis vel doloribus facere aspernatur! Blanditiis similique totam nostrum reiciendis ex vitae! Corrupti eius aperiam iste qui itaque minima, totam magnam? Quidem, voluptatibus similique? Tenetur, libero. Accusamus hic, ducimus illum voluptatibus eaque nemo officiis veritatis ea voluptas iusto id dolorum. Nulla nostrum quod nihil quisquam quas quam iste, ipsa commodi porro itaque?</p>
+                <button>Click HERE!</button>
+            </div>
+        </div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>
+

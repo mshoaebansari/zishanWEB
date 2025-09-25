@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent with 4 Child Boxes</title>
+    <style>
+        /* Parent Container */
+        .parent {
+            width: 90%;
+            margin: 20px auto;
+            display: flex;
+            flex-wrap: wrap; /* Responsive wrap */
+            justify-content: space-around;
+            border: 3px solid #333;
+            padding: 10px;
+            background-color: #f0f0f0;
+        }
+
+        
+        .child {
+            width: 45%; /
+            min-width: 200px;
+            height: 150px;
+            margin: 10px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5em; 
+            text-align: center;
+            border-radius: 10px;
+        }
+
+       
+
+        /* Responsive font size using media query */
+        @media (max-width: 600px) {
+            .child {
+                width: 100%;
+                font-size: 120%; /* Relative font size for small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child child1">Box 1</div>
+        <div class="child child2">Box 2</div>
+        <div class="child child3">Box 3</div>
+        <div class="child child4">Box 4</div>
+    </div>
+</body>
+</html>
